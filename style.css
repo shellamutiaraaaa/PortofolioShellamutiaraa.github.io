@@ -438,3 +438,49 @@ html, body { overflow-x: clip; }
   .item-rich .cert-frame { grid-template-columns: 1fr; }
   .cert-frame img { width: 100% !important; }
 }
+
+/* ===== WHITE + YELLOW THEME (all pages) ===== */
+:root { --bg: #fffdf5; --line: #f1e8c8; }
+#about::before, #experience::before, #projects::before, #certifications::before, #content::before, #ideas::before { background:
+  radial-gradient(620px 420px at 100% 0%, rgba(255,210,63,.30), transparent 70%),
+  radial-gradient(560px 400px at 0% 100%, rgba(255,210,63,.20), transparent 70%),
+  #fffdf5; }
+#experience::before, #certifications::before { background:
+  radial-gradient(620px 420px at 0% 0%, rgba(255,210,63,.26), transparent 70%),
+  radial-gradient(560px 400px at 100% 100%, rgba(255,210,63,.24), transparent 70%),
+  #fff9e3; }
+#experience::after { background: rgba(255,210,63,.25); }
+#projects > .eyebrow { color: var(--blue); }
+#projects > h2 { color: var(--ink); }
+#projects .pcard { border: 1px solid var(--line); box-shadow: 0 14px 36px rgba(120,90,0,.10); }
+#projects .pimg { background: linear-gradient(140deg, #fffaf0, #ffeeb0); }
+.focus div { background: #fff9e3; }
+
+/* Hero */
+.hero { background: linear-gradient(160deg, #ffffff 0%, #fff6d2 60%, #ffe48a 100%); color: var(--ink); }
+.g1 { background: #ffd23f; opacity: .5; }
+.g2 { background: #ffe9a3; opacity: .6; }
+.hero h1 { color: var(--navy); }
+.tagline { color: #2b3152; }
+.hl { color: var(--navy); background: linear-gradient(transparent 58%, #ffd23f 58%); }
+.sub { color: var(--muted); }
+.badge { background: #fff; border-color: var(--line); color: var(--navy); }
+.btn.ghost { border-color: var(--navy); color: var(--navy); }
+.hero .btn.primary { background: var(--navy); color: #fff; }
+.arch { background: linear-gradient(160deg, #ffd23f, #ffc21a); }
+
+/* Navigation */
+.brand, .menu-btn { color: var(--navy); }
+.brand span { color: #e0a800; }
+.nav-links a { color: #2b3152; }
+.nav-links a:hover, .nav-links a.active { color: var(--navy); background: rgba(255,210,63,.45); }
+.nav-wrap.scrolled, .nav-wrap:has(.open) { background: rgba(255,253,245,.94); box-shadow: 0 4px 20px rgba(120,90,0,.10); }
+
+/* Contact */
+.contact { background: linear-gradient(180deg, #fff6d2, #ffe48a); color: var(--ink); }
+.contact::before { background: #fff; opacity: .6; }
+.eyebrow.light { color: var(--blue); }
+.contact-inner > p { color: #4a5070; }
+.contact-inner > p.eyebrow { color: var(--blue); }
+.contact-grid a { background: #fff; border-color: var(--line); color: var(--navy); }
+footer { color: #5a5230; }
